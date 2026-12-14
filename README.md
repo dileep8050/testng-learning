@@ -1,51 +1,24 @@
-# Task 3 – TestNG
+# Task 4 – TestNG
 
-## Question 1 – Grouping Test Cases
+## Command to Execute
 
-### Smoke
 ```bash
-mvn clean test "-Dtags=Smoke"
+mvn clean test
 ```
 
-### Regression
-```bash
-mvn clean test "-Dtags=Regression"
-```
+## Question 1 – Custom Reports Using Listeners
 
-### Functional
-```bash
-mvn clean test "-Dtags=Functional"
-```
+- Open DemoQA Broken Links page.
+- Identify all HTTP and HTTPS links.
+- Validate links using `HttpURLConnection`.
+- Display passed and failed links in the console.
+- Implement a custom TestNG listener using `ITestListener`.
+- Display test execution status using listener messages.
 
-### Smoke + Regression
-```bash
-mvn clean test "-Dtags=Smoke,Regression"
-```
+## Question 2 – Retry Failed Test Cases
 
-### Exclude Regression
-```bash
-mvn clean test "-Dtags=!Regression"
-```
-
-## Question 2 – Data-Driven Testing using @DataProvider
-
-**TestNG Group:** `data`
-
-### Maven Command
-```bash
-mvn clean test "-Dtags=data"
-```
-
-## Question 3 – Test Dependency Management
-
-**TestNG Group:** `depends`
-
-### Maven Command
-```bash
-mvn clean test "-Dtags=depends"
-```
-
-### Test Execution Sequence
-1. Verify Page Title
-2. Add New Record to Web Table
-3. Verify Latest Added Record
+- Implement retry logic using `IRetryAnalyzer`.
+- Test 1 should pass on the first attempt.
+- Test 2 should fail.
+- Test 3 should fail on the first two attempts and pass on the third attempt.
+- Display retry messages in the console.
